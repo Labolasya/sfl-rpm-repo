@@ -1,0 +1,10 @@
+# format=1 apt=mirror pages=https://labolasya.github.io/sfl-rpm-repo formats=rpm tags=^v[0-9]+\.[0-9]+\.[0-9]+$ min=v1.14.5 exclude=^(?!SFL-) unsigned=true priority= key=1047bc9855d9af62a251442c24619731841b660a7ec70ca0bd9e9bb85d436dff rpm-layout=2
+SagerNet/sing-box v1.14.5 SFL-1.14.5-aarch64.rpm 796876976
+SagerNet/sing-box v1.14.5 SFL-1.14.5-armv7l.rpm 796877242
+SagerNet/sing-box v1.14.5 SFL-1.14.5-x86_64.rpm 796877309
+SagerNet/sing-box v1.14.6 SFL-1.14.6-aarch64.rpm 801230266
+SagerNet/sing-box v1.14.6 SFL-1.14.6-armv7l.rpm 801230788
+SagerNet/sing-box v1.14.6 SFL-1.14.6-x86_64.rpm 801230884
+SagerNet/sing-box v1.14.7 SFL-1.14.7-aarch64.rpm 816861842
+SagerNet/sing-box v1.14.7 SFL-1.14.7-armv7l.rpm 816862076
+SagerNet/sing-box v1.14.7 SFL-1.14.7-x86_64.rpm 816862101

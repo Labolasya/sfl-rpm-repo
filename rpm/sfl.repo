@@ -1,0 +1,8 @@
+[Labolasya-sfl]
+name=sfl from Labolasya
+mirrorlist=https://labolasya.github.io/sfl-rpm-repo/rpm/sfl/mirrorlist
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+skip_if_unavailable=1
+gpgkey=https://labolasya.github.io/sfl-rpm-repo/gpg.asc

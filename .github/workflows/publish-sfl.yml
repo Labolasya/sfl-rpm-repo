@@ -1,0 +1,49 @@
+name: Publish SFL yum repo
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Rebuild the index even if nothing changed
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: publish-sfl
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: Publish
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout this repo
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - name: Index SFL RPMs from SagerNet/sing-box releases
+        uses: jkroepke/release-pkg-index@v1
+        with:
+          repositories: SagerNet/sing-box
+          name: sfl
+          formats: rpm
+          exclude-assets: "^(?!SFL-)"
+          min-version: v1.14.5
+
+          publish: true
+          force: ${{ inputs.force || false }}
+          create-index-page: true
+          smoke-test: false
+
+          gpg-private-key: ${{ secrets.GPG_PRIVATE_KEY }}
+          gpg-passphrase: ${{ secrets.GPG_PASSPHRASE }}
+          gpg-fingerprint: ${{ vars.GPG_FINGERPRINT }}
+          public-key-file: packaging/gpg.asc

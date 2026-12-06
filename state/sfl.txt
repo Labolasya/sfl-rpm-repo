@@ -8,3 +8,6 @@ SagerNet/sing-box v1.14.6 SFL-1.14.6-x86_64.rpm 801230884
 SagerNet/sing-box v1.14.7 SFL-1.14.7-aarch64.rpm 816861842
 SagerNet/sing-box v1.14.7 SFL-1.14.7-armv7l.rpm 816862076
 SagerNet/sing-box v1.14.7 SFL-1.14.7-x86_64.rpm 816862101
+SagerNet/sing-box v1.14.8 SFL-1.14.8-aarch64.rpm 839525849
+SagerNet/sing-box v1.14.8 SFL-1.14.8-armv7l.rpm 839526154
+SagerNet/sing-box v1.14.8 SFL-1.14.8-x86_64.rpm 839526251
